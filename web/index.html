@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Matrícula Web</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1><i class="fas fa-graduation-cap"></i> Sistema de Matrícula Web</h1>
+            <p>Gestión integral de estudiantes, cursos y matrículas</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#estudiantes" class="nav-link">Estudiantes</a></li>
+                <li><a href="#profesores" class="nav-link">Profesores</a></li>
+                <li><a href="#cursos" class="nav-link">Cursos</a></li>
+                <li><a href="#grupos" class="nav-link">Grupos</a></li>
+                <li><a href="#matriculas" class="nav-link">Matrículas</a></li>
+                <li><a href="#reportes" class="nav-link">Reportes</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Sección de Inicio -->
+            <section id="inicio" class="section active">
+                <div class="welcome-section">
+                    <h2>Bienvenido al Sistema de Matrícula Web</h2>
+                    <p>Este sistema permite gestionar de manera integral el proceso de matrícula de estudiantes en una institución educativa.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-users"></i>
+                            <h3>Gestión de Estudiantes</h3>
+                            <p>Registro y administración completa de información estudiantil</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h3>Gestión de Profesores</h3>
+                            <p>Administración de docentes y sus especialidades</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-book"></i>
+                            <h3>Gestión de Cursos</h3>
+                            <p>Definición y configuración de cursos académicos</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-layer-group"></i>
+                            <h3>Gestión de Grupos</h3>
+                            <p>Creación y administración de grupos de estudio</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-clipboard-list"></i>
+                            <h3>Proceso de Matrícula</h3>
+                            <p>Sistema completo de matrícula estudiantil</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chart-bar"></i>
+                            <h3>Reportes y Estadísticas</h3>
+                            <p>Análisis y reportes del sistema académico</p>
+                        </div>
+                    </div>
+
+                    <div class="stats-section">
+                        <h3>Estadísticas del Sistema</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">10</span>
+                                <span class="stat-label">Estudiantes</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">10</span>
+                                <span class="stat-label">Profesores</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">12</span>
+                                <span class="stat-label">Cursos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">14</span>
+                                <span class="stat-label">Grupos</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">20</span>
+                                <span class="stat-label">Matrículas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Estudiantes -->
+            <section id="estudiantes" class="section">
+                <h2><i class="fas fa-users"></i> Gestión de Estudiantes</h2>
+                <div class="section-content">
+                    <div class="form-section">
+                        <h3>Registrar Nuevo Estudiante</h3>
+                        <form id="estudianteForm" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cedula">Cédula:</label>
+                                    <input type="text" id="cedula" name="cedula" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nombre">Nombre:</label>
+                                    <input type="text" id="nombre" name="nombre" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="apellido">Apellido:</label>
+                                    <input type="text" id="apellido" name="apellido" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+                                    <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email:</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telefono">Teléfono:</label>
+                                    <input type="tel" id="telefono" name="telefono">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="direccion">Dirección:</label>
+                                <textarea id="direccion" name="direccion" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Registrar Estudiante</button>
+                        </form>
+                    </div>
+
+                    <div class="list-section">
+                        <h3>Lista de Estudiantes</h3>
+                        <div class="search-box">
+                            <input type="text" id="buscarEstudiante" placeholder="Buscar estudiantes...">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Cédula</th>
+                                        <th>Nombre</th>
+                                        <th>Email</th>
+                                        <th>Teléfono</th>
+                                        <th>Estado</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="estudiantesTableBody">
+                                    <!-- Los datos se cargarán dinámicamente -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Profesores -->
+            <section id="profesores" class="section">
+                <h2><i class="fas fa-chalkboard-teacher"></i> Gestión de Profesores</h2>
+                <div class="section-content">
+                    <div class="form-section">
+                        <h3>Registrar Nuevo Profesor</h3>
+                        <form id="profesorForm" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profCedula">Cédula:</label>
+                                    <input type="text" id="profCedula" name="cedula" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profNombre">Nombre:</label>
+                                    <input type="text" id="profNombre" name="nombre" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profApellido">Apellido:</label>
+                                    <input type="text" id="profApellido" name="apellido" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="especialidad">Especialidad:</label>
+                                    <input type="text" id="especialidad" name="especialidad" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="profEmail">Email:</label>
+                                    <input type="email" id="profEmail" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profTelefono">Teléfono:</label>
+                                    <input type="tel" id="profTelefono" name="telefono">
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Registrar Profesor</button>
+                        </form>
+                    </div>
+
+                    <div class="list-section">
+                        <h3>Lista de Profesores</h3>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Cédula</th>
+                                        <th>Nombre</th>
+                                        <th>Especialidad</th>
+                                        <th>Email</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="profesoresTableBody">
+                                    <!-- Los datos se cargarán dinámicamente -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Cursos -->
+            <section id="cursos" class="section">
+                <h2><i class="fas fa-book"></i> Gestión de Cursos</h2>
+                <div class="section-content">
+                    <div class="form-section">
+                        <h3>Registrar Nuevo Curso</h3>
+                        <form id="cursoForm" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="codigoCurso">Código:</label>
+                                    <input type="text" id="codigoCurso" name="codigo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="nombreCurso">Nombre:</label>
+                                    <input type="text" id="nombreCurso" name="nombre" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="creditos">Créditos:</label>
+                                    <input type="number" id="creditos" name="creditos" min="1" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="duracionHoras">Duración (horas):</label>
+                                    <input type="number" id="duracionHoras" name="duracionHoras" min="1" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="descripcionCurso">Descripción:</label>
+                                <textarea id="descripcionCurso" name="descripcion" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Registrar Curso</button>
+                        </form>
+                    </div>
+
+                    <div class="list-section">
+                        <h3>Lista de Cursos</h3>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Código</th>
+                                        <th>Nombre</th>
+                                        <th>Créditos</th>
+                                        <th>Duración</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cursosTableBody">
+                                    <!-- Los datos se cargarán dinámicamente -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Grupos -->
+            <section id="grupos" class="section">
+                <h2><i class="fas fa-layer-group"></i> Gestión de Grupos</h2>
+                <div class="section-content">
+                    <div class="form-section">
+                        <h3>Crear Nuevo Grupo</h3>
+                        <form id="grupoForm" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cursoGrupo">Curso:</label>
+                                    <select id="cursoGrupo" name="id_curso" required>
+                                        <option value="">Seleccionar curso...</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="profesorGrupo">Profesor:</label>
+                                    <select id="profesorGrupo" name="id_profesor" required>
+                                        <option value="">Seleccionar profesor...</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="codigoGrupo">Código del Grupo:</label>
+                                    <input type="text" id="codigoGrupo" name="codigo_grupo" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cupoMaximo">Cupo Máximo:</label>
+                                    <input type="number" id="cupoMaximo" name="cupo_maximo" min="1" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="horario">Horario:</label>
+                                    <input type="text" id="horario" name="horario" placeholder="Ej: Lunes y Miércoles 8:00-10:00" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="aula">Aula:</label>
+                                    <input type="text" id="aula" name="aula" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="periodo">Período:</label>
+                                <input type="text" id="periodo" name="periodo" placeholder="Ej: 2025-1" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Crear Grupo</button>
+                        </form>
+                    </div>
+
+                    <div class="list-section">
+                        <h3>Lista de Grupos</h3>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Código</th>
+                                        <th>Curso</th>
+                                        <th>Profesor</th>
+                                        <th>Horario</th>
+                                        <th>Aula</th>
+                                        <th>Cupo</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="gruposTableBody">
+                                    <!-- Los datos se cargarán dinámicamente -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Matrículas -->
+            <section id="matriculas" class="section">
+                <h2><i class="fas fa-clipboard-list"></i> Gestión de Matrículas</h2>
+                <div class="section-content">
+                    <div class="form-section">
+                        <h3>Realizar Nueva Matrícula</h3>
+                        <form id="matriculaForm" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="estudianteMatricula">Estudiante:</label>
+                                    <select id="estudianteMatricula" name="id_estudiante" required>
+                                        <option value="">Seleccionar estudiante...</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="grupoMatricula">Grupo:</label>
+                                    <select id="grupoMatricula" name="id_grupo" required>
+                                        <option value="">Seleccionar grupo...</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="fechaMatricula">Fecha de Matrícula:</label>
+                                <input type="date" id="fechaMatricula" name="fecha_matricula" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Realizar Matrícula</button>
+                        </form>
+                    </div>
+
+                    <div class="list-section">
+                        <h3>Lista de Matrículas</h3>
+                        <div class="table-container">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Estudiante</th>
+                                        <th>Curso</th>
+                                        <th>Grupo</th>
+                                        <th>Profesor</th>
+                                        <th>Fecha</th>
+                                        <th>Estado</th>
+                                        <th>Nota</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="matriculasTableBody">
+                                    <!-- Los datos se cargarán dinámicamente -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Reportes -->
+            <section id="reportes" class="section">
+                <h2><i class="fas fa-chart-bar"></i> Reportes y Estadísticas</h2>
+                <div class="section-content">
+                    <div class="reports-grid">
+                        <div class="report-card">
+                            <h3>Reporte de Cupos por Grupo</h3>
+                            <p>Información detallada sobre la ocupación de cada grupo</p>
+                            <button class="btn btn-secondary" onclick="generarReporteCupos()">Generar Reporte</button>
+                        </div>
+                        
+                        <div class="report-card">
+                            <h3>Reporte de Estudiantes por Curso</h3>
+                            <p>Lista de estudiantes matriculados en cada curso</p>
+                            <button class="btn btn-secondary" onclick="generarReporteEstudiantes()">Generar Reporte</button>
+                        </div>
+                        
+                        <div class="report-card">
+                            <h3>Reporte de Rendimiento Académico</h3>
+                            <p>Estadísticas de notas y aprobación por curso</p>
+                            <button class="btn btn-secondary" onclick="generarReporteRendimiento()">Generar Reporte</button>
+                        </div>
+                        
+                        <div class="report-card">
+                            <h3>Estadísticas Generales</h3>
+                            <p>Resumen completo del sistema</p>
+                            <button class="btn btn-secondary" onclick="generarEstadisticasGenerales()">Generar Reporte</button>
+                        </div>
+                    </div>
+
+                    <div class="report-output">
+                        <h3>Resultado del Reporte</h3>
+                        <div id="reportOutput" class="report-content">
+                            <p>Selecciona un reporte para generar los resultados</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sistema de Matrícula Web. Proyecto de Base de Datos.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
